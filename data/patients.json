@@ -1,0 +1,14 @@
+[
+  {
+    "patientId": "P001",
+    "name": "John Silva",
+    "nic": "123456789V",
+    "dob": "1990-05-15",
+    "age": 36,
+    "address": "456 New Street, Kandy",
+    "caseHistory": [
+      "Diabetes",
+      "Hypertension"
+    ]
+  }
+]
